@@ -7,8 +7,7 @@ Computer Science student at **Sapienza University of Rome**, passionate about so
 
 📄 **Want the full picture? Grab my CV:**
 
-<a href="https://github.com/lucamastrx/lucamastrx/raw/main/cv/CV_Luca_Mastrantonio_IT.pdf"><img src="https://img.shields.io/badge/CV-Italiano-b08968?style=for-the-badge&labelColor=3d2c22&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAzaDJ2MTAuMTdsMy41OS0zLjU4TDE4IDExbC02IDYtNi02IDEuNDEtMS40MUwxMSAxMy4xN3oiLz48cGF0aCBkPSJNNSAxOWgxNHYySDV6Ii8%2BPC9zdmc%2B" alt="Download CV in Italian"/></a>&nbsp;
-<a href="https://github.com/lucamastrx/lucamastrx/raw/main/cv/CV_Luca_Mastrantonio_EN.pdf"><img src="https://img.shields.io/badge/CV-English-b08968?style=for-the-badge&labelColor=3d2c22&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAzaDJ2MTAuMTdsMy41OS0zLjU4TDE4IDExbC02IDYtNi02IDEuNDEtMS40MUwxMSAxMy4xN3oiLz48cGF0aCBkPSJNNSAxOWgxNHYySDV6Ii8%2BPC9zdmc%2B" alt="Download CV in English"/></a>
+<a href="https://github.com/lucamastrx/lucamastrx/raw/main/CV_Luca_Mastrantonio.pdf"><img src="https://img.shields.io/badge/Download-My%20CV-b08968?style=for-the-badge&labelColor=3d2c22&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAzaDJ2MTAuMTdsMy41OS0zLjU4TDE4IDExbC02IDYtNi02IDEuNDEtMS40MUwxMSAxMy4xN3oiLz48cGF0aCBkPSJNNSAxOWgxNHYySDV6Ii8%2BPC9zdmc%2B" alt="Download my CV"/></a>
 
 💬 Or let's talk on [LinkedIn](https://www.linkedin.com/in/lucamastrantonio) · [Email](mailto:lucamastrantonio@protonmail.com)
 
